@@ -1,0 +1,44 @@
+.header {
+  background-color: var(--header-bg);
+  color: white;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: white;
+    span { color: var(--text-light); }
+  }
+
+  &__nav {
+    display: flex;
+    gap: 2rem;
+
+    .nav-link {
+      color: var(--text-muted);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.2s;
+
+      &:hover, &.active { color: white; }
+      &.active { color: var(--accent-color); }
+    }
+  }
+
+  &__actions { display: flex; gap: 1rem; }
+}
